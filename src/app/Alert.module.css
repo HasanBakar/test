@@ -1,0 +1,10 @@
+/* Alert.module.css */
+@reference "./globals.css";
+
+.success { 
+  @apply bg-green-900 text-green-300 p-4 rounded-lg;
+}
+
+.danger {
+  @apply bg-red-900 text-red-300 p-4 rounded-lg;
+}
